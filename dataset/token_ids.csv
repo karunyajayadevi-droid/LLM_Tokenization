@@ -1,0 +1,6 @@
+Original Text,BERT Tokens,BERT Token IDs,GPT-2 Tokens,GPT-2 Token IDs
+artificial intelligence is transforming education,artificial intelligence is transforming education,"[7976, 4454, 2003, 17903, 2495]",art ificial Ġintelligence Ġis Ġtransforming Ġeducation,"[433, 9542, 4430, 318, 25449, 3707]"
+machine learning helps computers learn patterns,machine learning helps computers learn patterns,"[3698, 4083, 7126, 7588, 4553, 7060]",machine Ġlearning Ġhelps Ġcomputers Ġlearn Ġpatterns,"[30243, 4673, 5419, 9061, 2193, 7572]"
+natural language processing understands text,natural language processing understands text,"[3019, 2653, 6364, 19821, 3793]",natural Ġlanguage Ġprocessing Ġunderstands Ġtext,"[11802, 3303, 7587, 14759, 2420]"
+bert and gpt are popular language models,bert and gp ##t are popular language models,"[14324, 1998, 14246, 2102, 2024, 2759, 2653, 4275]",bert Ġand Ġg pt Ġare Ġpopular Ġlanguage Ġmodels,"[4835, 290, 308, 457, 389, 2968, 3303, 4981]"
+students use python for ai projects,students use python for ai projects,"[2493, 2224, 18750, 2005, 9932, 3934]",stud ents Ġuse Ġpython Ġfor Ġa i Ġprojects,"[19149, 658, 779, 21015, 329, 257, 72, 4493]"
